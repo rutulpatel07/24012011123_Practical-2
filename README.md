@@ -11,14 +11,14 @@ Create an Android Application to demonstrate **Activity Life Cycle** functions (
 ![Logcat Output](screenshots/logcat.png)
 
 ### 2. Toast Message Simulation
-| onCreate | onStart | onResume |
+| onCreate | onResume | onDestroy |
 | :---: | :---: | :---: |
 | <img src="screenshots/toast_1.png" width="250"> | <img src="screenshots/toast_2.png" width="250"> | <img src="screenshots/toast_3.png" width="250"> |
 
 ### 3. Snackbar Message Simulation
-| onPause | onStop | onDestroy |
+| onStart | onResume | onrestart |
 | :---: | :---: | :---: |
-| <img src="screenshots/snackbar_1.png" width="250"> | <img src="screenshots/snackbar_2.png" width="250"> | <img src="screenshots/snackbar_3.png" width="250"> |
+| <img src="screenshots/snackbar_2.png" width="250"> | <img src="screenshots/snackbar_1.png" width="250"> | <img src="screenshots/snackbar_3.png" width="250"> |
 
 ---
 
