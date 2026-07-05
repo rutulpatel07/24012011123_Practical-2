@@ -63,7 +63,7 @@ class MainActivity : AppCompatActivity() {
         //3. Snackbar msg
         val rootView = findViewById<View>(R.id.main)
         if(rootView != null){
-            Snackbar.make(rootView,msg, Snackbar.LENGTH_LONG).show()
+            Snackbar.make(rootView,msg, Snackbar.LENGTH_SHORT).show()
         }
     }
 
